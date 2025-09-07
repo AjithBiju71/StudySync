@@ -1,0 +1,15 @@
+<aside [class.collapsed]="collapsed" class="sidebar">
+  <div class="header">
+    <h3 *ngIf="!collapsed">Dashboard</h3>
+    <button class="toggle" (click)="toggle()">☰</button>
+  </div>
+  <ul>
+    <li><a routerLink="/dashboard" routerLinkActive="active">Home</a></li>
+    <li><a routerLink="/profile" routerLinkActive="active">Profile</a></li>
+    <li><a routerLink="/my-topics" routerLinkActive="active">My Topics</a></li>
+    <li><a routerLink="/all-topics" routerLinkActive="active">Explore Topics</a></li>
+    <li><a href="#" (click)="logout($event)">Logout</a></li>
+  </ul>
+</aside>
+
+

@@ -1,0 +1,11 @@
+<div class="layout" [class.collapsed]="sidebar.collapsed">
+    <app-sidebar #sidebar></app-sidebar>
+    <main class="main-content">
+        <h2>Profile</h2>
+        <div *ngIf="user">
+            <p><strong>Name:</strong> {{user.name}}</p>
+            <p><strong>Username:</strong> {{user.username}}</p>
+            <p><strong>Email:</strong> {{user.email}}</p>
+        </div>
+    </main>
+</div>

@@ -1,0 +1,7 @@
+<div class="layout" [class.collapsed]="sidebar.collapsed">
+    <app-sidebar #sidebar></app-sidebar>
+    <main class="main-content">
+        <h1>Welcome, {{ user?.name || 'User' }}</h1>
+        <p>This is your dashboard overview.</p>
+    </main>
+</div>

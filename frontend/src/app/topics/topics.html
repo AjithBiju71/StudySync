@@ -1,0 +1,9 @@
+<div class="layout" [class.collapsed]="sidebar.collapsed">
+    <app-sidebar #sidebar></app-sidebar>
+    <main class="main-content">
+        <h2>{{ pageTitle }}</h2>
+        <ul>
+            <li *ngFor="let t of topics">{{ t.title }}</li>
+        </ul>
+    </main>
+</div>
